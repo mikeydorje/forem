@@ -1,0 +1,22 @@
+app/assets/javascripts/utilities/buildArticleHTML.js
+  h_a5e25bc086eb00 325-332,348,467-473,477
+app/javascript/utilities/__tests__/buildArticleHTML.test.js
+  h_a5e25bc086eb00 107,111,114,122
+gems/forem_native/ext/forem_native/src/lib.rs
+  h_a5e25bc086eb00 7525-7526,7529-7542,7547-7548
+gems/forem_native/lib/forem_native.rb
+  h_a5e25bc086eb00 13
+spec/lib/forem_native_spec.rb
+  h_a5e25bc086eb00 9208,9213-9218
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4a1dfe2315fce3d7ee5a7ae6186aa3ff55d27bcf",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
