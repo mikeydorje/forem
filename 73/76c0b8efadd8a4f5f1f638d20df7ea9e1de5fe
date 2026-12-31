@@ -1,0 +1,34 @@
+.github/workflows/forem-native.yml
+  h_a5e25bc086eb00 341-342
+app/assets/javascripts/utilities/buildArticleHTML.js
+  h_a5e25bc086eb00 250,255-256,260-262,328,466
+app/javascript/utilities/__tests__/buildArticleHTML.test.js
+  h_a5e25bc086eb00 1-123
+app/serializers/homepage/article_serializer.rb
+  h_a5e25bc086eb00 45,142-144,151-158,346-348
+gems/forem_native/crates/forem_core/src/homepage_articles.rs
+  h_a5e25bc086eb00 72-73,432-443,561-562,618,628-629,689-690
+gems/forem_native/ext/forem_native/src/lib.rs
+  h_a5e25bc086eb00 7497,7525-7526,7531-7532,11898
+gems/forem_native/lib/forem_native.rb
+  h_a5e25bc086eb00 13,2171,2177
+lib/tasks/forem_native.rake
+  h_a5e25bc086eb00 2163-2172,2257-2263
+spec/lib/forem_native_spec.rb
+  h_a5e25bc086eb00 9171-9173,9195,9203-9212,9267-9269,9272-9274
+spec/requests/search_spec.rb
+  h_a5e25bc086eb00 212-236
+spec/serializers/homepage/article_serializer_spec.rb
+  h_a5e25bc086eb00 124-125,133-158,229-261
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7376c0b8efadd8a4f5f1f638d20df7ea9e1de5fe",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
