@@ -1,0 +1,30 @@
+app/services/html/parser.rb
+  h_a5e25bc086eb00 72-78,533-539
+app/services/markdown_processor/parser.rb
+  h_a5e25bc086eb00 129-135,252,254,331-332,336-338,341-343,350-407
+gems/forem_native/crates/forem_core/src/html.rs
+  h_a5e25bc086eb00 370,395,407,463-464,2501-2503,2514-2516,2535-2537,2554-2559,2583-2595,5067-5076
+gems/forem_native/crates/forem_core/src/markdown.rs
+  h_a5e25bc086eb00 191-198,200-203,243-249,252,271,282-287,291-321,559-643,963,968-970,981,1879,1887-1890,1906-1919,1923-1929,1937-1947,1950-1953,1955-1956,1960-1965,1968-1969,1973-1974,1977-1978,1981-1982,1985-1986,1989-1990,1994-1995,1998-1999,2002-2017,2020-2025,2028-2031,2038-2039,2041-2051,2053-2054,2073-2074,2078-2079,2084-2121
+gems/forem_native/ext/forem_native/src/lib.rs
+  h_a5e25bc086eb00 101-114,11368-11371
+gems/forem_native/lib/forem_native.rb
+  h_a5e25bc086eb00 13,154-162
+spec/lib/forem_native_spec.rb
+  h_a5e25bc086eb00 884-885,890-892,895-914,928-929,931-947,1019-1089,4104,4140-4141,4891-4892
+spec/services/html/parser_spec.rb
+  h_a5e25bc086eb00 36-47
+spec/services/markdown_processor/parser_spec.rb
+  h_a5e25bc086eb00 170-172,180,186,191-263
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "81e276ac93ba00db4e5df92c2cc52575536a12eb",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
