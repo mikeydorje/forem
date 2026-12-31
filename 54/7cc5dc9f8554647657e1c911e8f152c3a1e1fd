@@ -1,0 +1,16 @@
+app/assets/javascripts/utilities/buildArticleHTML.js
+  h_a5e25bc086eb00 250,255-256,260-261,330,471
+app/javascript/utilities/__tests__/buildArticleHTML.test.js
+  h_a5e25bc086eb00 4,31,109
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "547cc5dc9f8554647657e1c911e8f152c3a1e1fd",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
