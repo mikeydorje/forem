@@ -1,0 +1,20 @@
+app/views/organizations/show.html.erb
+  h_a5e25bc086eb00 23
+gems/forem_native/crates/forem_core/src/ssr/user_profile.rs
+  h_a5e25bc086eb00 648,861-882
+spec/requests/user/user_show_spec.rb
+  h_a5e25bc086eb00 49-61
+spec/support/forem_ssr_legacy_oracles.rb
+  h_a5e25bc086eb00 1821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e91c45e435986eba8beb252e4eca8cd5776d78b",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
