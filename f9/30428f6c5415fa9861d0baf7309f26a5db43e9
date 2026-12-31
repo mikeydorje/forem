@@ -1,0 +1,20 @@
+app/workers/users/refresh_cached_user_on_articles_worker.rb
+  h_a5e25bc086eb00 44
+lib/data_update_scripts/20261231174500_backfill_base_subscriber_cached_user_on_articles.rb
+  h_a5e25bc086eb00 27
+spec/lib/data_update_scripts/backfill_base_subscriber_cached_user_on_articles_spec.rb
+  h_a5e25bc086eb00 11-14,29-31,35
+spec/workers/users/refresh_cached_user_on_articles_worker_spec.rb
+  h_a5e25bc086eb00 22,27,33,35,48,162,173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f930428f6c5415fa9861d0baf7309f26a5db43e9",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
