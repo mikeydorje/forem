@@ -1,0 +1,16 @@
+app/workers/users/refresh_cached_user_on_articles_worker.rb
+  h_a5e25bc086eb00 9,12-15,22-32,34-40
+spec/workers/users/refresh_cached_user_on_articles_worker_spec.rb
+  h_a5e25bc086eb00 6-7,10,113-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "23f4783fc72fee57426e73d4c82c6b771222e341",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
