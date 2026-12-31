@@ -1,0 +1,14 @@
+app/javascript/__tests__/followButtons.test.js
+  h_a5e25bc086eb00 189-191,193,279-329
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2ed5369a18d218ef23bb0d6c87684aeca5776b69",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
