@@ -1,0 +1,24 @@
+spec/support/forem_ssr_legacy_oracles.rb
+  h_a5e25bc086eb00 1821
+app/views/organizations/show.html.erb
+  h_a5e25bc086eb00 23
+spec/requests/user/user_show_spec.rb
+  h_a5e25bc086eb00 49-61
+gems/forem_native/crates/forem_core/src/ssr/user_profile.rs
+  h_a5e25bc086eb00 648,861-882
+app/javascript/__tests__/followButtons.test.js
+  h_a5e25bc086eb00 186-280
+app/javascript/packs/followButtons.js
+  h_a5e25bc086eb00 476,484-487,501-503,509,536-544
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40da3c79ea45e1394b425fe3b06acbbc9c76d6ca",
+  "prompts": {},
+  "humans": {
+    "h_a5e25bc086eb00": {
+      "author": "Mikey Dorje <mikeydorje@gmail.com>"
+    }
+  }
+}
